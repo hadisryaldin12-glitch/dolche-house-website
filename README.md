@@ -1,87 +1,90 @@
 # DOLCHE HOUSE
 
-### Luxury Beauty Salon | Full-Stack Web Development
+### Luxury Beauty Salon Website — Dubai, UAE
 
-\<p align="center">   A modern digital experience for a luxury beauty salon in Dubai, UAE. \</p>
+\<p align="center">   \<img src="./dolche-house-homepage.jpeg" width="100%" alt="Dolche House Homepage"/> \</p>
 
-\<p align="center">   \<a href="[https://dolchehouse.com/](https://dolchehouse.com/)">Live Website\</a> •   \<a href="#features">Features\</a> •   \<a href="#screenshots">Screenshots\</a> \</p>
+\<p align="center">   A modern digital experience designed to showcase luxury beauty services, pricing, and appointment booking. \</p>
+
+\<p align="center">   \<a href="[https://dolchehouse.com/](https://dolchehouse.com/)">LIVE WEBSITE\</a> \</p>
 
 ---
 
-## Overview
+## 01. Project Overview
 
-Dolche House is a professional website developed for a luxury beauty salon based in Dubai, UAE.
+Dolche House is a digital platform developed for a luxury beauty salon in Dubai.
 
-The platform provides customers with an elegant digital experience to explore beauty services, discover pricing, and access appointment booking options.
+The website provides an elegant and accessible experience for customers to explore salon services, discover pricing, and access appointment booking.
 
-The project focuses on combining functionality, responsive design, and a user-friendly experience.
+## 02. Key Features
 
-## Features
+- Service catalog and service categories.
+- Beauty and hair care services.
+- Pricing and treatment information.
+- Appointment booking access.
+- Responsive desktop and mobile experience.
+- Business information and contact details.
 
-- **Service Showcase** — Explore hair, beauty, nail care, and eyelash services.
-- **Pricing Information** — Browse available services and their pricing.
-- **Appointment Booking** — Access appointment booking options.
-- **Responsive Design** — Optimized experience across desktop and mobile devices.
-- **Business Information** — Easy access to salon contact details.
+## 03. Technologies
 
-## Technologies Used
+| Technology | Application     |
+| ---------- | --------------- |
+| React      | Frontend        |
+| HTML5      | Structure       |
+| CSS3       | Styling         |
+| Node.js    | Backend         |
+| Java       | Backend         |
+| Database   | Data management |
 
-| Technology           | Purpose                        |
-| -------------------- | ------------------------------ |
-| React                | Frontend development           |
-| HTML5                | Website structure              |
-| CSS3                 | Styling and responsive layouts |
-| Node.js              | Backend development            |
-| Java                 | Backend development            |
-| Database Integration | Data management                |
-
-## Screenshots
+## 04. Project Screenshots
 
 ### Homepage
 
-
+\<img src="./dolche-house-homepage.jpeg" width="100%" alt="Homepage"/>
 
 ### Services
 
+\<p align="center">
+&#x20; \<img src="./dolche-house-services.jpeg" width="100%" alt="Services"/>
+\</p>
 
+\<p align="center">
+&#x20; \<img src="./dolche-house-services(2).jpeg" width="100%" alt="Services view 2"/>
+\</p>
 
-
-
-
+\<p align="center">
+&#x20; \<img src="./dolche-house-services(3).jpeg" width="100%" alt="Services view 3"/>
+\</p>
 
 ### Pricing
 
+\<img src="./dolche-house-pricing.jpeg" width="100%" alt="Pricing"/>
 
+### Booking Experience
 
-### Appointment Booking
-
-
+\<img src="./dolche-house-booking.jpeg" width="100%" alt="Booking"/>
 
 ### Mobile Experience
 
+\<img src="./dolche-house-mobile.jpeg" width="320" alt="Mobile website"/>
 
+## 05. Development Contribution
 
-## My Contribution
+Contributed to the development of the website across frontend and backend components, with a focus on delivering a functional and user-friendly digital experience.
 
-Worked on the development of the website across frontend and backend components, including database integration.
+## 06. Live Project
 
-The project demonstrates experience in building a complete business website and delivering a digital solution for a real-world client.
+**Website:** [https://dolchehouse.com/](https://dolchehouse.com/)
 
-## Live Website
+## 07. Repository Information
 
-[**Visit Dolche House**](https://dolchehouse.com/)
-
-## Source Code
-
-The source code is not publicly available because the project was delivered to the client and is proprietary.
-
-This repository serves as a project showcase, documenting the development work and final website experience.
+This repository is a project showcase. The source code is not publicly available because the project was delivered to the client.
 
 ---
 
 \<p align="center">
-&#x20; \<b>Dolche House\</b>\<br/>
-&#x20; Designed and developed with attention to detail.
+&#x20; \<b>DOLCHE HOUSE\</b>\<br/>
+&#x20; Luxury Beauty. Digital Experience.
 \</p>
 
 
