@@ -1,62 +1,87 @@
-Dolche House Salon
+# DOLCHE HOUSE
 
-Full-Stack Web Development Project
+### Luxury Beauty Salon | Full-Stack Web Development
 
-About the Project
+\<p align="center">   A modern digital experience for a luxury beauty salon in Dubai, UAE. \</p>
 
-A professional website developed for Dolche House Salon in Dubai, UAE.
+\<p align="center">   \<a href="[https://dolchehouse.com/](https://dolchehouse.com/)">Live Website\</a> •   \<a href="#features">Features\</a> •   \<a href="#screenshots">Screenshots\</a> \</p>
 
-The website showcases salon services, pricing information, and appointment booking options.
+---
 
-Technologies Used
+## Overview
 
-- React
-- HTML5
-- CSS3
-- Java
-- Node.js
-- Database Integration
+Dolche House is a professional website developed for a luxury beauty salon based in Dubai, UAE.
 
-Key Features
+The platform provides customers with an elegant digital experience to explore beauty services, discover pricing, and access appointment booking options.
 
-- Beauty and hair services
-- Nail care and eyelash services
-- Service and pricing information
-- Appointment booking options
-- Business contact information
+The project focuses on combining functionality, responsive design, and a user-friendly experience.
 
-My Role
+## Features
 
-I developed the website, working across the frontend, backend, and database components.
+- **Service Showcase** — Explore hair, beauty, nail care, and eyelash services.
+- **Pricing Information** — Browse available services and their pricing.
+- **Appointment Booking** — Access appointment booking options.
+- **Responsive Design** — Optimized experience across desktop and mobile devices.
+- **Business Information** — Easy access to salon contact details.
 
-Live Website
+## Technologies Used
 
-https://dolchehouse.com/
+| Technology           | Purpose                        |
+| -------------------- | ------------------------------ |
+| React                | Frontend development           |
+| HTML5                | Website structure              |
+| CSS3                 | Styling and responsive layouts |
+| Node.js              | Backend development            |
+| Java                 | Backend development            |
+| Database Integration | Data management                |
 
-Source Code
+## Screenshots
 
-The source code is not included because the project was delivered to the client and is not available for public distribution.
+### Homepage
 
-This repository showcases the project and myProject Screenshots
 
-Homepage
 
-![Dolche House Homepage](dolche-house-homepage.jpeg)
+### Services
 
-Booking Page
 
-![Dolche House Booking](./dolche-house-booking.jpeg)
 
-Mobile View
 
-![Dolche House Mobile](dolche-house-mobile.jpeg)
 
-Pricing
 
-![Dolche House Pricing](dolche-house-pricing.jpeg)
 
-Services
+### Pricing
 
-![Dolche House Services](dolche-house-services.jpeg) development experience without exposing proprietary source code.
+
+
+### Appointment Booking
+
+
+
+### Mobile Experience
+
+
+
+## My Contribution
+
+Worked on the development of the website across frontend and backend components, including database integration.
+
+The project demonstrates experience in building a complete business website and delivering a digital solution for a real-world client.
+
+## Live Website
+
+[**Visit Dolche House**](https://dolchehouse.com/)
+
+## Source Code
+
+The source code is not publicly available because the project was delivered to the client and is proprietary.
+
+This repository serves as a project showcase, documenting the development work and final website experience.
+
+---
+
+\<p align="center">
+&#x20; \<b>Dolche House\</b>\<br/>
+&#x20; Designed and developed with attention to detail.
+\</p>
 
 
